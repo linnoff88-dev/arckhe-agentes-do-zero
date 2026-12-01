@@ -158,7 +158,7 @@
         {
           "rot": "Terminal · baixar o modelo e criar a pasta",
           "icone": "terminal",
-          "conteudo": "python3 --version                    # precisa ser 3.10 ou mais novo\ncd ~ && [ -d agentes-do-zero-v72 ] || git clone -q https://github.com/inematds/agentes-do-zero-v72   # o kit (em outra pasta que a sua)\nmkdir -p ~/agente-do-zero/trabalho   # a pasta do seu agente\nollama list | grep -q \"^llama3.2\" || ollama pull llama3.2     # baixa só se ainda não tiver (2 GB)\nollama run llama3.2 \"Diga oi em cinco palavras.\" 2>/dev/null"
+          "conteudo": "python3 --version                    # precisa ser 3.10 ou mais novo\ncd ~ && [ -d agentes-do-zero-v72 ] || git clone -q https://github.com/linnoff88-dev/arckhe-agentes-do-zero-v72   # o kit (em outra pasta que a sua)\nmkdir -p ~/agente-do-zero/trabalho   # a pasta do seu agente\nollama list | grep -q \"^llama3.2\" || ollama pull llama3.2     # baixa só se ainda não tiver (2 GB)\nollama run llama3.2 \"Diga oi em cinco palavras.\" 2>/dev/null"
         }
       ],
       "saida": {
