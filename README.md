@@ -35,11 +35,11 @@ se mede sozinho.
 
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/392-sistema-de-agentes-do-zero-monte-o-seu-agente-de-ia-nos-10-passos-com-ia-gratis-no-computador/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
 
-Formato INEMA Learning v7.2 Â· conteÃºdo aberto e gratuito Â· [inema.club](https://linnoff88-dev.github.io/arckhe-ai/)
+Formato ARCKHÉ Learning v7.2 Â· conteÃºdo aberto e gratuito Â· [arckhé.club](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ---
 
