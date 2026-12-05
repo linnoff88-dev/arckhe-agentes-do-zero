@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""INEMA Learning v7.2 — gera o curso a partir de conteudo/ (PT na raiz; EN/ES em en/ e es/).
+"""ARCKHÉ Learning v7.2 — gera o curso a partir de conteudo/ (PT na raiz; EN/ES em en/ e es/).
 
     python3 gerar.py            # PT (raiz)
     python3 gerar.py --lang en  # quando existir conteudo/en/
@@ -497,13 +497,13 @@ def cabeca(titulo, desc, prefixo, lang, canon, curso_id, pag="", extra_css=()):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Sora:wght@600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="{at}assets/v71.css"/>
 <link rel="stylesheet" href="{at}assets/v72.css"/>{extra}
-<meta name="generator" content="INEMA Learning {VERSAO}"/>
+<meta name="generator" content="ARCKHÉ Learning {VERSAO}"/>
 <script>try{{if(JSON.parse(localStorage.getItem("{curso_id}:tema"))==="papel")document.documentElement.setAttribute("data-tema","papel")}}catch(e){{}}</script>
 </head>"""
 
 
 def topo(curso, aulas, ui, prefixo, atual=""):
-    """Menu do topo no padrão dos cursos INEMA (v2): curso | ARCKHÉ - PRO à esquerda; uma entrada por aula e Aa à direita."""
+    """Menu do topo no padrão dos cursos ARCKHÉ (v2): curso | ARCKHÉ - PRO à esquerda; uma entrada por aula e Aa à direita."""
     links = "".join(
         f'<a href="{prefixo}aulas/{a["slug"]}/index.html" class="tlink{" on" if a["slug"] == atual else ""}"'
         f'{" aria-current=\"page\"" if a["slug"] == atual else ""} title="{attr(a["titulo"])}">'
@@ -640,7 +640,7 @@ def pagina_aula(curso, aulas, a, idx, ui, lang):
     nav_fim = (f'<div class="fim-aula">{btn_ant}'
                f'<button type="button" class="btn neutro concluir" aria-pressed="false">{ic("check")}{ui["marcar_concluida"]}</button>{btn_prox_cheio}</div>')
     canon = f'{curso["url"]}aulas/{a["slug"]}/'
-    titulo = f'{a["titulo"]} · {curso["nome"]} · INEMA'
+    titulo = f'{a["titulo"]} · {curso["nome"]} · ARCKHÉ'
     # 7.5.1: arquivos de tipos opcionais entram só na aula que usa o tipo (curso antigo não precisa deles)
     tipos = {x["tipo"] for x in a["secoes"]}
     extra = [n for t, n in (("simconversa", "v72-conversa"), ("conferidor", "v72-conferidor"),
@@ -701,7 +701,7 @@ def pagina_inicio(curso, aulas, ui, lang):
                  + sec_diagrama(v["diagrama"], ui)
                  + f'<div class="vs-fim"><div class="vs-pasta"><p class="vs-rot">{ic("check")}{r["titulo"]}</p>'
                  + f'<p class="vs-raiz">{ic("pasta")}<code>{r["pasta"]}</code></p><ul>{arqs}</ul></div>{saida}</div></section>')
-    return (cabeca(f'{curso["nome"]} · INEMA', p["lead"], prefixo, lang, curso["url"], id_curso(curso))
+    return (cabeca(f'{curso["nome"]} · ARCKHÉ', p["lead"], prefixo, lang, curso["url"], id_curso(curso))
             + f'<body class="inicio" data-curso="{id_curso(curso)}" data-total="{len(aulas)}" data-total-ex="{total_ex(aulas)}">' + topo(curso, aulas, ui, prefixo)
             + '<div class="casca">' + lado(curso, aulas, ui, prefixo, "")
             + '<main class="principal" id="conteudo"><div class="miolo">'
